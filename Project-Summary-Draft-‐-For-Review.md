@@ -6,8 +6,8 @@ _Team Name:_ **TEAM 19**
 **_Project Members:_**
 | Name                    | ID       |
 |-------------------------|----------|
-| Sarabpreet Singh Rekhi  | 40154067 |
 | Rancy Chadha            | 40221591 |
+| Sarabpreet Singh Rekhi  | 40154067 |
 | Wei Qi                  | 40198872 |
 | Wenxue Zhao             | 40187305 |
 
