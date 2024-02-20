@@ -31,7 +31,9 @@ Our investigation revolves around two core research questions:
 
 ## Model Design and Algorithms
 
-To tackle these questions, we will employ a suite of regression models suited for predicting continuous variables such as article shares. Our analytical arsenal will include:
+To tackle these questions, the **class of models** that we will employ are a suite of **regression models** since they are best suited for predicting continuous variables such as article shares. 
+
+_Algorithms that we would use for comparison are:_
 
 * Linear Regression for establishing a baseline understanding of linear feature relationships.
 * Random Forest Regression to capture complex, non-linear feature interactions.
