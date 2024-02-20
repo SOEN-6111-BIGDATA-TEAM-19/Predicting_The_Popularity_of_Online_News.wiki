@@ -42,7 +42,3 @@ _Algorithms that we would use for comparison are:_
 ## Evaluation Metrics
 
 Model performance will be assessed using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and Mean Squared Error (MSE), ensuring a comprehensive evaluation of accuracy and predictive quality.
-
-## Insights and Strategic Implications
-
-Ultimately, this project aims to transcend mere predictive accuracy, striving to shed light on the strategic elements of content creation and distribution. By identifying the key drivers of article popularity, we intend to get data-driven strategies for maximizing audience engagement and article impact.
