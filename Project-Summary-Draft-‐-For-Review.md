@@ -1,7 +1,6 @@
 # SOEN 6111 BigData Project - Team 19
 
-## Project Title: Predicting the Popularity of Online News
-# $${\color{#f51490}Project \space Title:\spacePredict \spacePopularity \spaceOf \space Online \space News}$$
+# $${\color{#f51490}Project \space Title: \space Predict \space Popularity \space Of \space Online \space News}$$
 
 **_Project Members:_**
 - Rancy Chadha (40221591)
