@@ -1,9 +1,7 @@
-# SOEN 6111 BigData Project - Team 19
-
-# $${\color{#f51490}Project \space Title: \space Predict \space Popularity \space Of \space Online \space News}$$
+# $${\color{#66cccc}Project \space Title: \space Predict \space Popularity \space Of \space Online \space News}$$
 
 ## SOEN 6111 BigData Project
-** Team Name: ** TEAM 19
+** Team Name:** TEAM 19
 
 **_Project Members:_**
 - Rancy Chadha (40221591)
