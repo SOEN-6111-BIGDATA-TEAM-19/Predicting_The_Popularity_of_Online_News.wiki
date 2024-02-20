@@ -1,7 +1,7 @@
 # $${\color{#088da5}Project \space Title: \space Predict \space Popularity \space Of \space Online \space News}$$
 
 ## SOEN 6111 BigData Project
-** _Team Name:_** ### TEAM 19
+** _Team Name:_** **TEAM 19**
 
 **_Project Members:_**
 | Name                    | ID       |
