@@ -20,7 +20,7 @@ By examining the influence of article features and the role of content type and 
 
 ## Dataset Overview
 
-The foundation of our analysis is a Dataset encompassing 61 attributes across 39,797 news articles. These attributes cover a broad spectrum, including basic metrics like word counts, multimedia elements, and advanced indicators such as keyword performance and sentiment analysis. The "shares" attribute, indicating the article's popularity, serves as our target variable. This extensive Dataset offers a fertile ground for exploring the multifaceted nature of content engagement.
+The foundation of our analysis is a Dataset encompassing **61 attributes** across **39,797 news articles**. These attributes cover a broad spectrum, including basic metrics like_ word counts, multimedia elements_, and advanced indicators such as _keyword performance and sentiment analysis_. The "shares" attribute, indicating the article's popularity, serves as our target variable. This extensive Dataset offers a fertile ground for exploring the multifaceted nature of content engagement.
 
 ## Research Questions
 
